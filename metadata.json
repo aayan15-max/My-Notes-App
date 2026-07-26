@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "A highly advanced and responsive AI chat assistant designed to emulate JARVIS, featuring secure logins, real-time message streaming from Gemini, document context parsing, text-to-speech feedback, voice recognition input, and full usage metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
